@@ -1,1 +1,1 @@
-See the README.
+See the [README](https://github.com/gusg21/painless/blob/master/README.md).
